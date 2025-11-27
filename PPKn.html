@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agama - SMA Santa Theresia</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+  
+        .navbar-nav .nav-link {
+            position: relative;
+            padding-bottom: 6px;
+        }
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            width: 0%;
+            height: 2px;
+            background: white;
+            bottom: 0;
+            left: 0;
+            transition: 0.3s ease;
+        }
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+        nav.navbar {
+            background: rgba(23, 135, 137, 0.7) !important;
+            backdrop-filter: blur(12px);
+        }
+        .navbar-nav .nav-link.active {
+            font-weight: bold;
+            color: #ffffff !important; 
+        }
+
+ 
+        .hero {
+            background-image: url('img/Untitledd\ design.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+        }
+        .hero::before {
+            content:"";
+            position:absolute;
+            top:0; left:0;
+            width:100%; height:100%;
+            background:rgba(0,0,0,0.35);
+            z-index:1;
+        }
+        .hero > * {
+            position:relative;
+            z-index:2;
+        }
+
+
+        .poster-wrapper {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 20px;
+}
+
+
+.poster-row {
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+.poster-left {
+    width: 45%;
+}
+.poster-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+
+.poster-right {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.image-box {
+    width: 100%;
+    height: 260px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #eee;
+}
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.text-box.first {
+    flex-grow: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+
+.text-box.second {
+    width: 97%;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+      
+        footer {
+            background: #0a9396;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="img/maxresdefault-removebg-preview.png" height="40">  
+                Projek Kolaborasi
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Sejarah.html">Perubahan Gaya Hidup Masyarakat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Agama.html">Melawan FOMO</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="PPKn.html">Pelanggaran UUD Zaman Sekarang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="PKWU.html">Shampoo Alami</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Konsultasi.html">Konsultasi</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO HEADER -->
+    <header class="hero">
+        <h1 class="fw-bold">Menganalisis Kasus Pelanggaran Hak dan Kewajiban Berdasarkan UUD 1945 Pada Zaman Sekarang</h1>
+        <p>PPKn</p>
+    </header>
+
+
+  <section class="poster-wrapper">
+
+    <!-- ROW ATAS -->
+    <div class="poster-row">
+
+        <!-- POSTER KIRI -->
+        <div class="poster-left">
+            <img src="img/Kuning dan Cokelat Ilustrasi Undang Undang Korupsi Infografis.jpg">
+        </div>
+
+        <!-- KANAN (image + text1) -->
+        <div class="poster-right">
+
+            <div class="image-box">
+                <img src="img/WhatsApp Image 2025-11-26 at 10.45.30_3b2ca0ad.jpg">
+            </div>
+
+            <div class="text-box first">
+              <h3 class="fw-bold">Pelanggaran UUD dan Aksi Anarkis</h3>
+            <p>
+                Kebebasan berpendapat merupakan salah satu hak mendasar dalam UUD 1945. 
+                Namun kebebasan ini tidak boleh menimbulkan kerusakan, kekerasan, atau merugikan orang lain.
+                Banyak kasus belakangan menunjukkan bahwa sebagian remaja belum memahami batas tersebut.
+                Salah satu contoh terjadi di Banten, ketika 14 remaja diamankan karena ikut membakar pos polisi dan 
+                merencanakan pelemparan molotov. Ini bukan lagi ekspresi bebas, tetapi pelanggaran hukum serius.
+            </p>
+             <h6>1. Pasal 28E Ayat (3) UUD 1945</h6>
+            <p>
+                Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. 
+                Namun kebebasan ini wajib dilakukan secara damai, tanpa membahayakan keselamatan orang lain 
+                atau merusak fasilitas umum.
+            </p>
+
+            <h6>2. UU No. 9 Tahun 1998</h6>
+            <p>
+                Undang-undang ini mengatur bahwa penyampaian pendapat harus:
+                <br>• Tidak mengganggu ketertiban umum
+                <br>• Tidak merusak fasilitas umum atau pribadi
+                <br>• Tidak mengancam keselamatan
+                <br>• Menghormati hak orang lain  
+                <br><br>
+                Artinya, demonstrasi harus dilakukan secara tertib dan bertanggung jawab.
+            </p>
+            <h6>3. Pasal 170 KUHP</h6>
+            <p>
+                Pasal ini memberi ancaman pidana hingga lima tahun enam bulan bagi siapa pun yang melakukan kekerasan terhadap orang atau barang di muka umum. Membakar pos polisi, membawa senjata tajam, atau merencanakan pelemparan molotov termasuk dalam kategori ini.
+
+            </p>
+            <H6>Mengapa Aksi Anarkis Bisa Terjadi?</H6>
+<P>Kasus seperti ini tidak muncul begitu saja. Ada beberapa faktor yang sering menjadi pemicunya:
+
+<br>•⁠  ⁠Kurangnya edukasi hukum dan kewarganegaraan, terutama pada remaja.
+<br>•⁠  ⁠Pengaruh kelompok dan tekanan pergaulan yang mendorong seseorang melakukan tindakan nekat.
+<br>•⁠  ⁠Misinterpretasi kebebasan, seolah-olah kritik harus disampaikan melalui tindakan ekstrem.
+<br>•⁠  ⁠Arus media sosial yang mempercepat penyebaran ajakan, provokasi, atau tantangan berbahaya.
+<br><br>
+Jika hal-hal ini tidak dikendalikan, aksi yang awalnya hanya bentuk ekspresi bisa berkembang menjadi pelanggaran hukum yang merugikan banyak pihak.
+
+</P>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TEXT BOX 2 (horizontal bawah) -->
+    <div class="text-box second">
+        <h6>Peran Kita sebagai Warga Negara</h6>
+<p>Sebagai bagian dari negara demokratis, kita memiliki tanggung jawab besar untuk menjaga ruang kebebasan agar tetap sehat, aman, dan tidak disalahgunakan. Salah satu cara penting adalah dengan menggunakan hak secara bertanggung jawab. Kita boleh menyampaikan kritik dan pendapat, tetapi harus dilakukan dengan cara yang damai, terarah, tidak merugikan orang lain, dan tidak melanggar hukum, karena kebebasan tanpa tanggung jawab hanya akan membuka pintu menuju kekacauan. Selain itu, kita perlu mengedukasi diri tentang hukum. Mengetahui hak saja tidak cukup; kita juga perlu memahami aturan dan batasannya. Pemahaman yang baik mengenai UUD 1945, KUHP, dan UU No. 9 Tahun 1998 akan membantu kita menghindari tindakan ilegal yang mungkin dilakukan tanpa sadar.
+
+Sebagai warga negara, kita juga harus menjadi agen perdamaian di lingkungan sosial. Ini berarti tidak ikut-ikutan provokasi atau ajakan yang berpotensi berujung pada kekerasan. Sebaliknya, kita harus berani mengingatkan teman, menolak ajakan anarkis, memilih cara damai dalam menyampaikan pendapat, serta mengutamakan dialog daripada emosi. Di era digital, kebijaksanaan dalam menggunakan media sosial juga sangat penting. Media sosial sering menjadi tempat penyebaran provokasi, hoaks, atau tantangan berbahaya, sehingga kita harus selalu memverifikasi informasi, berhati-hati terhadap konten yang memicu kekerasan, tidak menyebarkan provokasi, dan justru ikut mendorong penyebaran pesan-pesan positif.
+
+Tidak kalah penting, kita perlu melibatkan diri dalam kegiatan atau komunitas yang bersifat membangun. Bersikap kritis itu baik, peduli itu wajib, tetapi penyampaian pendapat harus dilakukan melalui cara yang positif. Berpartisipasi dalam organisasi sekolah, kegiatan sosial, atau diskusi komunitas adalah contoh kegiatan produktif yang membantu menyalurkan aspirasi tanpa kekerasan dan tetap menjaga nilai-nilai demokrasi.</p> 
+<br>
+<p class="fw-bold">Sumber</p><p>•⁠ https://nasional.kompas.com/read/2025/09/08/12495841/gen-z-fomo-dan-tragedi-di-balik-demonstrasi?page=all<br> •⁠ https://www.liputan6.com/regional/read/6146683/massa-aksi-demo-bakar-pos-polisi-lalu-lintas-di-kota-serang-banten </p>
+    </div>
+
+</section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>"Menjadi Pemimpin yang Peduli, Kreatif, dan Berwawasan Global"</p>
+        <small>Credit: Kelompok 3</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

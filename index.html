@@ -1,0 +1,318 @@
+  <!DOCTYPE html>
+  <html lang="id">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Gaya Hidup Berkelanjutan - SMA Santa Theresia</title>
+
+      <!-- Bootstrap -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+      <style>
+          body, html {
+              height: 100%;
+          }
+
+          body {
+              display: flex;
+              flex-direction: column;
+              min-height: 100vh;
+              background: #f4f6f9;
+          }
+
+          main {
+              flex: 1;
+          }
+
+        
+          header {
+              position: relative;
+              width: 100%;
+              height: 200px;
+              padding: 100px;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              overflow: hidden;
+              margin-bottom: 40px;
+          }
+
+        
+          section {
+              position: relative;
+              width: 100%;
+              height: 100px;
+              padding: 100px;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              overflow: hidden;
+              margin-bottom: 40px;
+          }
+
+      
+
+          section img {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              pointer-events: none;
+          }
+
+          #text {
+              position: absolute;
+              color: #ffffff;
+              font-size: 4vw;
+              z-index: 9;
+              text-align: center;
+              font-weight: 700;
+              padding: 0 20px;
+              line-height: 1.2;
+          }
+
+
+          .two-col-section {
+              background: linear-gradient(180deg, #5dbfd5 0%, #52c584 100%);
+              border-radius: 20px;
+                padding: 150px 40px;
+              margin: 0 auto 90px auto;
+          
+          }
+          .two-col-section h1 {
+              color: #1b6499 !important;
+          }
+          .two-col-section p {
+              color: hsl(204, 19%, 95%) !important;
+          }
+.two-col-section .row {
+    align-items: center;         
+}
+
+.two-col-section img {
+    width: 100%;
+    height: 50%;
+    border-radius: 50px;
+}
+          
+          .main {
+              width: 100%;
+              padding: 30px 0;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              background-color: #52c584;
+              gap: 30px;
+              height: 50%;
+          }
+
+          .profile-card {
+              width: 220px;
+              height: 220px;
+              background: #fff;
+              border-radius: 50%;
+              box-shadow: 0 0 22px #3336;
+              position: relative;
+              overflow: hidden;
+              transition: .6s;
+              cursor: pointer;
+          }
+
+          .profile-card:hover {
+              transform: translateY(-15px);
+          }
+
+          .profile-card .img img {
+              width: 100%;
+              height: 100%;
+              border-radius: 50%;
+              object-fit: cover;
+              transition: .6s;
+          }
+.navbar-nav .nav-link {
+    position: relative;
+    padding-bottom: 6px;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: white;
+    bottom: 0;
+    left: 0;
+    transition: 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+nav.navbar {
+    background: rgba(23, 135, 137, 0.7) !important;
+    backdrop-filter: blur(12px);
+}
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: #ffffff !important; 
+}
+
+          .caption {
+              position: absolute;
+              bottom: 20px;
+              width: 100%;
+              text-align: center;
+              opacity: 0;
+              transform: translateY(20px);
+              transition: .6s;
+              font-weight: bold;
+              color: #f3f7f7;
+          }
+
+          .profile-card:hover img {
+              transform: scale(1.1);
+              filter: blur(1px) brightness(80%);
+          }
+
+          .profile-card:hover .caption {
+              transform: translateY(0);
+              opacity: 1;
+          }
+
+          footer {
+              background: #0a9396;
+              color: white;
+              padding: 20px;
+              text-align: center;
+              margin-top: auto;
+          }
+        .hero {
+      position: relative;
+      width: 100%;
+      height: 200%; 
+      background-image: url(./img/WhatsApp-Image-2022-10-01-at-13.31.24-1.jpg);
+      background-size: cover;
+      background-position: center;
+      overflow: hidden; 
+      padding: 200px
+        }
+
+  .hero::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 150px; 
+      background: linear-gradient(to top, #3a5894, transparent);
+      z-index: 1;
+  }
+  #text {
+      position: absolute;
+      color: #ffffff;
+      font-size: 4vw;
+      z-index: 2; 
+      text-align: center;
+      font-weight: 700;
+      width: 100%;
+      top: 50%;
+      transform: translateY(-50%);
+  }
+  nav {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 30px 100px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10000;
+      background-color: #0a9396;
+  }
+      </style>
+  </head>
+
+  <body>
+      <!-- NAVBAR -->
+      <nav class="navbar navbar-expand-lg navbar-dark" >
+          <div class="container">
+              <a class="navbar-brand fw-bold" href="index.html">
+                  <img src="img/maxresdefault-removebg-preview.png" height="40">
+                  Projek Kolaborasi
+              </a>
+              <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                  <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="nav">
+                  <ul class="navbar-nav ms-auto">
+                      <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                      <li class="nav-item"><a class="nav-link" href="Sejarah.html">Perubahan Gaya Hidup Masyarakat</a></li>
+                      <li class="nav-item"><a class="nav-link" href="Agama.html">Melawan FOMO</a></li>
+                      <li class="nav-item"><a class="nav-link" href="PPKn.html">Pelanggaran UUD Zaman Sekarang</a></li>
+                      <li class="nav-item"><a class="nav-link" href="PKWU.html">Shampoo Alami</a></li>
+                      <li class="nav-item"><a class="nav-link" href="Konsultasi.html">Konsultasi</a></li>
+                  </ul>
+              </div>
+          </div>
+      </nav>
+
+    <!-- HERO -->
+  <header class="hero">
+      <h2 id="text">
+          TRANSISI BANGSA:<br>
+          Dari Jejak Sejarah ke Gaya Hidup Berkelanjutan Generasi Z Indonesia
+      </h2>
+    </header>
+
+  <!-- PENGERTIAN --> 
+  <section class="two-col-section">
+      <div class="container py-5">
+          <div class="row align-items-center">
+
+              <div class="col-md-6 mb-4 mb-md-0">
+                  <img src="img/ajsbduhashudb.jpg" class="img-fluid rounded-3 shadow-sm" alt="Work Image">
+              </div>
+
+              <div class="col-md-6 ">
+                  <h1 class="display-5 fw-bold text-secondary mb-4">PENGERTIAN</h1>
+                  <p class="mb-4">Transisi bangsa merujuk pada perubahan signifikan dalam struktur sosial, ekonomi, dan budaya suatu negara. Dalam konteks Generasi Z Indonesia, transisi ini mencakup penghargaan terhadap warisan sejarah bangsa, seperti perjuangan kemerdekaan dan keragaman budaya, serta adopsi gaya hidup berkelanjutan yang ramah lingkungan. Generasi Z, dengan akses informasi yang luas, diharapkan dapat belajar dari sejarah dan berinovasi untuk menciptakan solusi yang berkelanjutan, menghubungkan pemahaman masa lalu dengan upaya membangun masa depan yang lebih baik.</p>
+                  
+              </div>
+
+          </div>
+      </div>
+  </section>
+
+
+      <!-- PROFILE CIRCLES -->
+      <div class="main">
+          <div class="profile-card">
+              <div class="img">
+                  <img src="img/WhatsApp_Image_2025-11-25_at_14.51.26_b0e294f9-removebg-preview.png" alt="Ana">
+              </div>
+              <div class="caption">Ana<br>10.4/25</div>
+          </div>
+
+          <div class="profile-card">
+              <div class="img">
+                  <img src="img/WhatsApp_Image_2025-11-25_at_14.51.27_837d049f-removebg-preview.png" alt="Taro">
+              </div>
+              <div class="caption">Taro<br>10.4/24</div>
+          </div>
+
+          <div class="profile-card">
+              <div class="img">
+                  <img src="img/biji.png" alt="..." >
+              </div>
+              <div class="caption">Austin<br>10.4/14</div>
+          </div>
+      </div>
+
+      <!-- FOOTER -->
+      <footer >
+          <p>"Menjadi Pemimpin yang Peduli, Kreatif, dan Berwawasan Global"</p>
+          <small>Credit: Kelompok 3</small>
+      </footer>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+  </html>
